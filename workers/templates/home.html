@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AVV CONSTRUCTION</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fffbe6;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #ffd700, #ffa500);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #222;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #fff1b5;
+      padding: 10px 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d2691e;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: #fff7cc;
+    }
+
+    .hero h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .hero button {
+      background-color: #ffcc00;
+      border: none;
+      padding: 15px 25px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 5px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background-color 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #e6b800;
+    }
+
+    .section {
+      padding: 40px 20px;
+      background: #fffbe6;
+    }
+
+    .section h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+    }
+
+    .worker-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .worker-card {
+      background: #fff8c6;
+      border: 1px solid #ffd700;
+      border-radius: 8px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .worker-card i {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #d4af37;
+    }
+
+    footer {
+      background: #ffdd57;
+      padding: 10px;
+      text-align: center;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AVV CONSTRUCTION 🏗️</h1>
+  </header>
+
+  <nav>
+    <a href="/">Dashboard</a>
+    <a href="/add/">Add Worker</a>
+      <a href="/add-material/">Material Entry</a>
+    <a href="/summary/">Workers Payment</a>
+    <a href="/materials/">Materials Payment</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Empowering Your Site Management</h2>
+    <p>Track workers, payments, and progress—simple and fast.</p>
+    <button onclick="location.href='/add/'">Get Started</button>
+  </div>
+
+  <div class="section">
+    <h3>Worker Categories</h3>
+    <div class="worker-grid">
+      <div class="worker-card">
+        <i class="fas fa-person-digging"></i>
+        <p>Masheri</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-hard-hat"></i>
+        <p>Mason</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-people-carry"></i>
+        <p>Male Coolies</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-female"></i>
+        <p>Female Coolies</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-hammer"></i>
+        <p>Stone Breaker</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-user-cog"></i>
+        <p>Other Workers</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 AVV Construction. Designed with heart in Tamil Nadu 💛
+  </footer>
+
+</body>
+</html>

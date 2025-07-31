@@ -1,0 +1,116 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Material Summary | AVV Construction</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff9db;
+      background-image: url("{% static 'images/elephant_bg.png' %}");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      background-size: contain;
+    }
+
+    header {
+      background: linear-gradient(to right, #ffdd57, #ffbb33);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+      color: #444;
+    }
+
+    .summary-container {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #fff5c2;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #fffef1;
+    }
+
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #ffd86f;
+      text-align: left;
+      font-size: 0.95em;
+    }
+
+    th {
+      background-color: #ffeb99;
+      color: #333;
+    }
+
+    .back-link {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .back-link a {
+      color: #d2691e;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><i class="fas fa-clipboard-list"></i> Material Summary</h1>
+  </header>
+
+  <div class="summary-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Supplier Name</th>
+          <th>Material Type</th>
+          <th>Contact No</th>
+          <th>Issued Date</th>
+          <th>Total Amount (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for material in materials %}
+        <tr>
+          <td>{{ material.supplier_name }}</td>
+          <td>{{ material.material_type }}</td>
+          <td>{{ material.contact_no }}</td>
+          <td>{{ material.issued_date }}</td>
+          <td>{{ material.total_amount }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="5" style="text-align:center; color:#888;">No materials recorded yet.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <div class="back-link">
+      <a href="/">← Back to Dashboard</a>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -7,7 +7,9 @@ class Worker(models.Model):
         ('male_collis', 'Male Collis'),
         ('female_collis', 'Female Collis'),
         ('stone_breaker', 'Stone Breaker'),
-        ('other', 'Other'),
+        ('painter', 'Painter'),
+    ('electrician', 'Electrician'),
+    ('plumber', 'Plumber'),
     ]
 
     STATUS_CHOICES = [

@@ -1,7 +1,16 @@
 from django import forms
 from .models import Worker, Material, Payment
+
+
 class WorkerForm(forms.ModelForm):
-    date = forms.DateField(input_formats=['%d-%m-%Y'], widget=forms.DateInput(attrs={'type': 'date'}))
+    date = forms.DateField(
+    input_formats=['%Y-%m-%d'],
+    widget=forms.DateInput(attrs={'type': 'date'})
+)
+
+
+
+   
 
     class Meta:
         model = Worker

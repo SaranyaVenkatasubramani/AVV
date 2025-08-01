@@ -50,6 +50,12 @@
       flex-direction: column;
     }
 
+    label {
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #996600;
+    }
+
     input, select, textarea {
       padding: 10px;
       margin-bottom: 20px;
@@ -74,13 +80,6 @@
 
     button:hover {
       background-color: #e6b800;
-    }
-
-    .calendar-button {
-      background-color: transparent;
-      border: none;
-      cursor: pointer;
-      margin-left: 10px;
     }
 
     .back-link {
@@ -135,6 +134,23 @@
     <form method="POST" onsubmit="showToast()">
       {% csrf_token %}
 
+      <label for="id_date">Date:</label>
+      {{ form.date }}
+
+      <label for="id_name">Name:</label>
+      {{ form.name }}
+
+      <label for="id_contact">Contact:</label>
+      {{ form.contact }}
+
+      <label for="id_worker_type">Worker Type:</label>
+      {{ form.worker_type }}
+
+      <label for="id_attendance_status">Attendance Status:</label>
+      {{ form.attendance_status }}
+
+      <label for="id_base_payment">Base Payment:</label>
+      {{ form.base_payment }}
 
       <button type="submit"><i class="fas fa-plus-circle"></i> Register Worker</button>
     </form>

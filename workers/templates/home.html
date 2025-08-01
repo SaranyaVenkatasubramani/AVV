@@ -1,3 +1,5 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,10 +9,12 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
   <style>
     body {
-      margin: 0;
+      background-image: url("{% static 'images/image.png' %}");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
       font-family: 'Segoe UI', sans-serif;
-      background: #fffbe6;
-      color: #333;
+      margin: 0;
     }
 
     header {
@@ -158,11 +162,17 @@
       </div>
       <div class="worker-card">
         <i class="fas fa-user-cog"></i>
-        <p>Other Workers</p>
+        <p>Painter</p>
       </div>
-    </div>
-  </div>
-
+      <div class="worker-card">
+        <i class="fas fa-user-cog"></i>
+        <p>Electrician</p>
+      </div>
+      <div class="worker-card">
+        <i class="fas fa-user-cog"></i>
+        <p>Plumber</p>
+      </div>
+    
   <footer>
     © 2025 AVV Construction. Designed with heart in Tamil Nadu 💛
   </footer>
